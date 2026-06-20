@@ -1,7 +1,7 @@
 # Game of Life (Игра «Жизнь»)
 
 Программа на C для симуляции клеточного автомата «Жизнь» Джона Конвея с динамическим управлением скоростью. Использует библиотеку ncurses для отображения в терминале.
-Данный проект был разработан в качестве вступительного испытания в Школу 21 (образовательный проект Сбера).
+Данный проект был разработан в качестве вступительного испытания в Школу 21.
 Особенности алгоритма:
 - Тороидальное поле 80×25 (зацикленное по краям)
 - Классические правила игры «Жизнь»
@@ -12,7 +12,7 @@
 ## Установка
 
 ```bash
-git clone https://github.com/vera-melikhova/Game_of_Life.git
+git clone https://github.com/vera-melikhova/game_of_Life.git
 cd Game_of_Life
 ```
 
@@ -27,3 +27,13 @@ gcc -Wall -Wextra -Werror -std=c11 -o game_of_life game_of_life.c -lncurses
 - Компилятор GCC (поддерживающий C11 стандарт)
 - Библиотека ncurses (libncurses-dev)
 - Терминал с поддержкой ncurses
+
+## Запуск
+
+```bash
+./game_of_life < 1.txt
+./game_of_life < 2.txt
+./game_of_life < 3.txt
+./game_of_life < 4.txt
+./game_of_life < 5.txt
+```
