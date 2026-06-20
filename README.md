@@ -14,7 +14,7 @@
 
 ```bash
 git clone https://github.com/vera-melikhova/game_of_Life.git
-cd Game_of_Life
+cd game_of_Life
 ```
 
 ## Запуск
