@@ -17,7 +17,7 @@ git clone https://github.com/vera-melikhova/game_of_Life.git
 cd game_of_Life
 ```
 
-## Запуск
+## Компиляция
 
 ```bash
 gcc -Wall -Wextra -Werror -std=c11 -o game_of_life game_of_life.c -lncurses
